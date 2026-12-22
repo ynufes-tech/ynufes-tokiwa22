@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260702.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^5.2.4",
     "eslint": "^9.39.5",
     "eslint-plugin-vue": "^10.12.1",
