@@ -31,7 +31,7 @@
     "vue-eslint-parser": "^10.4.2",
     "vue-tsc": "^3.3.14"
   },
-  "packageManager": "pnpm@10.20.0",
+  "packageManager": "pnpm@10.34.5",
   "pnpm": {
     "overrides": {
       "terser@>=5 <5.51.3": "5.51.3",
