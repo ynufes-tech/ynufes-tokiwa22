@@ -22,7 +22,6 @@
     "@cloudflare/workers-types": "^4.20260702.1",
     "@types/node": "^24.19.2",
     "@vitejs/plugin-vue": "^5.2.4",
-    "@vue/typescript": "^1.8.20",
     "eslint": "^9.39.5",
     "eslint-plugin-vue": "^10.12.1",
     "prettier": "^3.10.1",
@@ -35,6 +34,7 @@
   "packageManager": "pnpm@10.20.0",
   "pnpm": {
     "overrides": {
+      "terser@>=5 <5.51.3": "5.51.3",
       "minimatch@>=10 <11": "^11.0.1",
       "yaml@>=2 <2.8.3": "^2.8.3"
     }
