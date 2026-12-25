@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "microcms-js-sdk": "^3.6.0",
-    "swiper": "^12.2.0",
+    "swiper": "^14.0.0",
     "vue": "^3.5.45",
     "vue-gtag": "^3.7.1",
     "vue-inner-image-zoom": "^3.0.3",
@@ -19,22 +19,22 @@
     "vuex": "^4.1.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260702.1",
-    "@types/node": "^24.19.2",
-    "@vitejs/plugin-vue": "^5.2.4",
-    "eslint": "^9.39.5",
+    "@cloudflare/workers-types": "^5.0.0",
+    "@types/node": "^26.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "eslint": "^10.0.0",
     "eslint-plugin-vue": "^10.12.1",
     "prettier": "^3.10.1",
-    "sass": "^1.108.2",
-    "typescript": "^5.9.3",
-    "vite": "^6.4.6",
+    "sass": "^2.0.0",
+    "typescript": "^7.0.0",
+    "vite": "^8.0.0",
     "vue-eslint-parser": "^10.4.2",
     "vue-tsc": "^3.3.14"
   },
-  "packageManager": "pnpm@10.34.5",
+  "packageManager": "pnpm@12.30.1",
   "pnpm": {
     "overrides": {
-      "terser@>=5 <5.51.3": "5.51.3",
+      "terser@>=5 <5.51.3": "5.51.4",
       "minimatch@>=10 <11": "^11.0.1",
       "yaml@>=2 <2.8.3": "^2.8.3"
     }
